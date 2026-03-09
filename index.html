@@ -2,73 +2,47 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Desafío 1 - JavaScript</title>
-    <link rel="stylesheet" href="estilos.css" />
+    <title>Desafio 3 Diego Yañez</title>
+
+    <style>
+      body {
+        display: flex;
+        flex-direction: column;
+        background-color: beige;
+      }
+
+      a {
+        all: unset;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: lightcoral;
+        width: 7em;
+        height: 3em;
+        border-radius: 10px;
+      }
+
+      h1 {
+        display: flex;
+        justify-content: center;
+      }
+      div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 3em;
+      }
+    </style>
   </head>
-
   <body>
-    <section>
-      <div class="card">
-        <div class="img-card"></div>
-        <h6>Laptop Gamer AMD</h6>
-        <p>Precio base: $<span class="precio-inicial"></span></p>
+    <h1>Ejercicios Desafio 3</h1>
 
-        <p>
-          Cantidad:
-          <span class="cantidad">0</span>
-          <button
-            onclick="
-              const productQuantityBase = document.querySelector('.cantidad');
-              const productQuantity = Number(productQuantityBase.textContent);
-              const productQuantityCounter = productQuantity + 1;
-              productQuantityBase.innerHTML = productQuantityCounter;
-
-              const productPriceBase =
-                document.querySelector('.precio-inicial');
-              const productPrice = Number(productPriceBase.textContent);
-
-              const finalProductValue = productPrice * productQuantityCounter;
-              const totalValueBase = document.querySelector('.valor-total');
-              totalValueBase.innerHTML = finalProductValue;
-
-              
-
-              // console.log(productPrice)
-
-              console.log(finalProductValue);
-            "
-          >
-            +
-          </button>
-          <button
-            onclick="
-              const productQuantityBaseNegative = document.querySelector('.cantidad');
-              const productQuantityNegative = Number(productQuantityBaseNegative.textContent);
-              const productQuantityCounterNegative = productQuantityNegative - 1;
-              productQuantityBaseNegative.innerHTML = productQuantityCounterNegative;
-
-              const productPriceBaseNegative =
-                document.querySelector('.precio-inicial');
-              const productPriceNegative = Number(productPriceBaseNegative.textContent);
-
-              const finalProductValueNegative = productPriceNegative * productQuantityCounterNegative;
-              const totalValueBaseNegative = document.querySelector('.valor-total');
-              totalValueBaseNegative.innerHTML = finalProductValueNegative;
-              console.log(finalProductValueNegative);
-            "
-          >
-            -
-          </button>
-        </p>
-      </div>
-    </section>
-
-    <div class="total-section">
-      <p>Total a pagar: $<span class="valor-total"></span></p>
+    <div>
+      <a href="./pintar2-2.html" target="_blank">Pintar2.2</a>
+      <a href="./pintar2-3.html" target="_blank">Pintar2.3</a>
+      <a href="./4_colores.html" target="_blank">4 Colores</a>
+      <a href="./keydown.html" target="_blank">Keydown</a>
     </div>
-
-    <script src="script.js"></script>
   </body>
 </html>
